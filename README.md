@@ -11,6 +11,7 @@ To analyze e-commerce customer behaviour and sales performance, identify importa
 - Total Records: 5,000
 - Total Columns: 18
 - Date Range: 2023-01-01 to 2024-03-26
+- Source: E-Commerce Customer Behaviour & Sales Analysis - TR (Kaggle)
 
 ## Tools and Technologies
 - Python
@@ -29,6 +30,10 @@ To analyze e-commerce customer behaviour and sales performance, identify importa
 5. Retrieve SQL results into Pandas.
 6. Create 8 visualizations and summarize key insights.
 
+## GitHub Repository
+
+Project Repository: https://github.com/mallika057/Ecommerce_Capstone_2
+
 ## Key Findings
 - Total sales revenue: 4,915,544.57
 - Electronics generated the highest category revenue.
@@ -41,7 +46,7 @@ To analyze e-commerce customer behaviour and sales performance, identify importa
 - `data/` – Raw and cleaned datasets
 - `charts/` – Saved visualizations
 - `sql/` – SQL analysis script
-- `capstone2_ecommerce_analysis.ipynb` – Python analysis notebook
+- `ecommerce_analysis.ipynb` – Python analysis notebook
 
 ## Author
 Capstone 2 Project
